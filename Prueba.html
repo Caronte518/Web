@@ -1,0 +1,26 @@
+
+
+<head>
+    <title>Pagina de experimento</title>
+   
+</head>
+
+<body>
+    <hr> 
+     <h1>Titulo de ejemplo</h1>
+    <p>Prueba random</p>
+<p>Quieres jugar un juego?</p><br><a href= "https://www.leagueoflegends.com/es-es/">enlace</a>
+<p><img src="Recursos/1.jpg" title="Neeko" height="400" width="800" id="Fondo" >Neeko es el mejor campeon del juego</p>
+<input type="radio" name="Juego" value="hombre"> lol
+<input type="radio" name="Juego" value="mujer"> clash of clans
+<button onclick="iNTENTO()">Prueba</button>
+<script>
+const imagenes = ["Recursos/1.jpg","Recursos/2.jpg","Recursos/3.jpg","Recursos/4.jpg","Recursos/5.jpg"];
+let index =0
+function iNTENTO(){
+    index = (index +1)% imagenes.length;
+    document.getElementById("Fondo").src = imagenes[index];
+}
+    
+</script>
+</body>
